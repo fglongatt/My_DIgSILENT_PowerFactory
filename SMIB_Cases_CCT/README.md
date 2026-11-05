@@ -1,3 +1,5 @@
- Rotor Angle Transient Stability Analysis
+ # Single Machine Infinite Busbar (SMIB) for Rotor Angle Transient Stability Analysis
 
- <img width="622" height="839" alt="image" src="https://github.com/user-attachments/assets/2be3c5cc-ca3b-41f0-9a36-0d0788f157b7" />
+<img width="957" height="1307" alt="image" src="https://github.com/user-attachments/assets/35df2637-5abb-41a4-8b15-daeb37e8ffd4" />
+
+
